@@ -1,0 +1,22 @@
+# Data
+data/*.csv
+data/*.parquet
+*.csv
+*.parquet
+
+# Environment
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.cursor/
+*.log
+
+# Large files
+*.pth
+*.bin
+wandb/

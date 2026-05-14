@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+tqdm
+pandas-ta
+pyarrow
+wandb
