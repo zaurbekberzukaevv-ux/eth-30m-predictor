@@ -1,10 +1,18 @@
+# Основные библиотеки
 pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
-torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
 tqdm
-pandas-ta
 pyarrow
+pandas-ta
+
+# PyTorch (CPU версия — для ноутбука)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+torchaudio
+
+# Дополнительно (для экспериментов)
 wandb
